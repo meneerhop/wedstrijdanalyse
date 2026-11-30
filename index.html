@@ -148,7 +148,7 @@ const logo = (src, alt) => { const d = el('div', 'logo'); const i = el('img'); i
 
 NIEUWLAND.vorm.forEach((r) => document.getElementById('vorm').append(el('span', 'pip ' + r, r)));
 [[NIEUWLAND.positie + 'e', 'positie'], [NIEUWLAND.punten, 'punten'], [NIEUWLAND.gespeeld, 'gespeeld'], [NIEUWLAND.voor + '-' + NIEUWLAND.tegen, 'doelsaldo']]
-  .forEach(([v, l]) => { const s = el('div', 'stat'); s.append(el('b', '', v), el('span', '', l)); 
+  .forEach(([v, l]) => { const s = el('div', 'stat'); s.append(el('b', '', v), el('span', '', l)); document.getElementById('stats').append(s); });
 (function(){
   const wrap = document.getElementById('stand-wrap');
   const h = document.createElement('h3'); h.textContent = 'Stand 5e klasse E'; wrap.append(h);
