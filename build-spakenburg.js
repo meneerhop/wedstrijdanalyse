@@ -46,8 +46,15 @@ const existing  = JSON.parse(wasmeer.substring(dashStart, dashEnd).trim().replac
 const newDash = {
   wasmeer_wedstrijden: [
     {id:"B1",datum:"2026-09-12",ronde:"Beker poulefase",competitie:"Beker",locatie:"Thuis",tegenstander:"Nieuwland ASC 5",voor:"4",tegen:"3",instagram:"Beker poulefase. Spakenburg wint nipt van Nieuwland 5 (4-3)."},
+    {id:"W1",datum:"2026-09-19",ronde:"1e ronde",competitie:"Competitie",locatie:"Thuis",tegenstander:"AH'78 2",voor:"4",tegen:"1",instagram:"Seizoensopener gewonnen van AH'78 2 (4-1)."},
+    {id:"W2",datum:"2026-09-26",ronde:"2e ronde",competitie:"Competitie",locatie:"Uit",tegenstander:"BVV '31 2",voor:"6",tegen:"1",instagram:"Ruime uitoverwinning bij BVV '31 2 (6-1)."},
+    {id:"W3",datum:"2026-10-03",ronde:"3e ronde",competitie:"Competitie",locatie:"Thuis",tegenstander:"Laren 99 sv 3",voor:"2",tegen:"2",instagram:"Gelijkspel thuis tegen Laren 99 sv 3 (2-2)."},
+    {id:"W4",datum:"2026-10-10",ronde:"4e ronde",competitie:"Competitie",locatie:"Uit",tegenstander:"Victoria 3",voor:"4",tegen:"3",instagram:"Nipt gewonnen bij Victoria 3 (4-3)."},
+    {id:"W5",datum:"2026-10-31",ronde:"7e ronde",competitie:"Competitie",locatie:"Uit",tegenstander:"Huizen 3",voor:"6",tegen:"2",instagram:"Ruime uitoverwinning bij Huizen 3 (6-2)."},
+    {id:"W6",datum:"2026-11-07",ronde:"8e ronde",competitie:"Competitie",locatie:"Thuis",tegenstander:"Forza Almere 2",voor:"6",tegen:"5",instagram:"Thriller thuis: Spakenburg wint nipt van Forza Almere 2 (6-5)."},
     {id:"B2",datum:"2026-11-14",ronde:"Beker 2e ronde",competitie:"Beker",locatie:"Thuis",tegenstander:"Nieuwland ASC 8",voor:"7",tegen:"1",instagram:"Ruime bekerwinst op Nieuwland 8 (7-1)."},
-    {id:"W1",datum:"2026-11-21",ronde:"10e ronde",competitie:"Competitie",locatie:"Thuis",tegenstander:"Wasmeer 2",voor:"1",tegen:"1",instagram:"Gelijkspel in de 10e ronde (1-1). Wasmeer haalde een punt weg bij de thuisploeg."}
+    {id:"W7",datum:"2026-11-21",ronde:"10e ronde",competitie:"Competitie",locatie:"Thuis",tegenstander:"Wasmeer 2",voor:"1",tegen:"1",instagram:"Gelijkspel in de 10e ronde (1-1). Wasmeer haalde een punt weg bij de thuisploeg."},
+    {id:"W8",datum:"2026-11-28",ronde:"11e ronde",competitie:"Competitie",locatie:"Uit",tegenstander:"Loosdrecht 4",voor:"4",tegen:"0",instagram:"Klinkende uitoverwinning bij Loosdrecht 4 (0-4)."}
   ],
   nieuwland_wedstrijden: existing.nieuwland_wedstrijden,
   wasmeer_doelpunten: [],
@@ -87,14 +94,14 @@ const newHero = [
   "</section>"
 ].join('\n');
 
-const newLead = "<p class='ig-lead' data-read lang='nl'>Spakenburg staat eerste en is dit seizoen nog ongeslagen: zes overwinningen en twee gelijke spelen in acht competitieduels (20 punten). Met 33 doelpunten in acht duels scoren ze gemiddeld meer dan 4 per wedstrijd. In de beker versloegen ze zowel Nieuwland 5 (4-3) als Nieuwland 8 (7-1). Wasmeer haalde vorige week een punt weg bij hen (1-1). Nieuwland pakte tegen dezelfde tegenstanders <b data-draw='val' data-source='gemeenschappelijk' data-where='tegenstander=Totaal' data-field='nieuwland_punten'>—</b> punten, Spakenburg <b data-draw='val' data-source='gemeenschappelijk' data-where='tegenstander=Totaal' data-field='wasmeer_punten'>—</b>.</p>";
+const newLead = "<p class='ig-lead' data-read lang='nl'>Spakenburg staat eerste en is dit seizoen nog ongeslagen: zes overwinningen en twee gelijke spelen in acht competitieduels (20 punten). Met 33 doelpunten scoren ze gemiddeld meer dan 4 per wedstrijd. Vorige week wonnen ze 4-0 bij Loosdrecht. Thuis lieten ze wel twee keer punten liggen: gelijkspel tegen Laren (2-2) en Wasmeer (1-1). In de beker versloegen ze zowel Nieuwland 5 (4-3) als Nieuwland 8 (7-1). Nieuwland pakte tegen dezelfde tegenstanders <b data-draw='val' data-source='gemeenschappelijk' data-where='tegenstander=Totaal' data-field='nieuwland_punten'>—</b> punten, Spakenburg <b data-draw='val' data-source='gemeenschappelijk' data-where='tegenstander=Totaal' data-field='wasmeer_punten'>—</b>.</p>";
 
 const newGameplan = [
   "<div class='ig-plan'>",
-  "<div class='ig-step'><h3>Organiseer je verdediging</h3><p>29 goals in 7 duels. Spakenburg scoort continu. Een compact blok met weinig ruimte achter de linie is de basis.</p></div>",
+  "<div class='ig-step'><h3>Organiseer je verdediging</h3><p>33 goals in 8 duels, gemiddeld meer dan 4 per wedstrijd. Spakenburg scoort continu. Een compact blok met weinig ruimte achter de linie is de basis.</p></div>",
   "<div class='ig-step'><h3>Gebruik de counter</h3><p>Ze spelen aanvallend en staan hoog. Er is ruimte achter hun verdediging. Wissel snel van verdedigen naar aanvallen.</p></div>",
   "<div class='ig-step'><h3>Eerste twintig minuten overleven</h3><p>Thuisteams beginnen doorgaans sterk. Houd de nul in het eerste kwartier en kom daarna voor staan.</p></div>",
-  "<div class='ig-step'><h3>Geloof erin</h3><p>Wasmeer speelde hier vorige week 1-1 gelijk. Nieuwland zit in de lift met drie opeenvolgende overwinningen.</p></div>",
+  "<div class='ig-step'><h3>Geloof erin</h3><p>De twee gelijke spelen van Spakenburg waren thuis: Laren (2-2) en Wasmeer (1-1) twee weken geleden. Op eigen veld zijn ze niet onfeilbaar. Nieuwland kan een punt of meer pakken.</p></div>",
   "<div class='ig-step'><h3>Geen risico bij gelijke stand</h3><p>Als het 0-0 of 1-1 staat, is een punt meenemen een prima resultaat. Niet alles op alles gooien en terugkomen met lege handen.</p></div>",
   "</div>"
 ].join('\n');
