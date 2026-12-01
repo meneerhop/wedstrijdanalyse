@@ -334,10 +334,10 @@ details.ig-card>summary{padding:14px 0}
 
 
 <style>
-.ig-step-formation{display:flex;gap:20px;align-items:center}
+.ig-step-formation{grid-column:1/-1;display:flex;gap:28px;align-items:center}
 .ig-step-formation>div{flex:1}
-.ig-pitch{width:82px;flex:none;border-radius:6px}
-@media(max-width:640px){.ig-step-formation{flex-direction:column-reverse;align-items:flex-start}.ig-pitch{width:108px}}
+.ig-pitch{width:110px;flex:none;border-radius:6px}
+@media(max-width:640px){.ig-step-formation{grid-column:auto;flex-direction:row;align-items:center}.ig-pitch{width:88px}}
 .score{display:inline-block;padding:1px 8px;border-radius:999px;font-size:.82em;font-weight:700;line-height:1.6;white-space:nowrap}
 .score-w{background:rgba(40,160,80,.16);color:#196a35;border:1px solid rgba(40,160,80,.3)}
 .score-d{background:rgba(170,130,0,.14);color:#7a5c00;border:1px solid rgba(170,130,0,.28)}
