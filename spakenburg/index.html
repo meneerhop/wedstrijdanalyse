@@ -333,11 +333,31 @@ details.ig-card>summary{padding:14px 0}
 </section>
 
 
+<style>
+.ig-step-formation{display:flex;gap:20px;align-items:center}
+.ig-step-formation>div{flex:1}
+.ig-pitch{width:82px;flex:none;border-radius:6px}
+@media(max-width:640px){.ig-step-formation{flex-direction:column-reverse;align-items:flex-start}.ig-pitch{width:108px}}
+.score{display:inline-block;padding:1px 8px;border-radius:999px;font-size:.82em;font-weight:700;line-height:1.6;white-space:nowrap}
+.score-w{background:rgba(40,160,80,.16);color:#196a35;border:1px solid rgba(40,160,80,.3)}
+.score-d{background:rgba(170,130,0,.14);color:#7a5c00;border:1px solid rgba(170,130,0,.28)}
+.score-l{background:rgba(200,40,40,.13);color:#a01818;border:1px solid rgba(200,40,40,.28)}
+</style>
 <section id='gameplan'>
 <p class='ig-kicker'>Zo pakken we ze</p>
 <h2>Gameplan</h2>
 <div class='ig-plan'>
-<div class='ig-step'><h3>Formatie: 4-3-3</h3><p>Spakenburg speelt in een 4-3-3. Drie aanvallers op de voorste linie geven breedte en diepgang. Houd er rekening mee dat zowel de flanken als het centrum bezet zijn.</p></div>
+<div class='ig-step ig-step-formation'><div><h3>Formatie: 4-3-3</h3><p>Drie aanvallers op de voorste linie geven breedte en diepgang. Zowel de flanken als het centrum zijn bezet.</p></div><svg class='ig-pitch' viewBox='0 0 100 150' xmlns='http://www.w3.org/2000/svg' aria-label='4-3-3 formatie Spakenburg'>
+<rect x='2' y='2' width='96' height='146' rx='3' fill='rgba(40,140,70,.18)' stroke='rgba(255,255,255,.38)' stroke-width='1.5'/>
+<line x1='2' y1='75' x2='98' y2='75' stroke='rgba(255,255,255,.28)' stroke-width='1'/>
+<circle cx='50' cy='75' r='14' fill='none' stroke='rgba(255,255,255,.28)' stroke-width='1'/>
+<rect x='25' y='2' width='50' height='16' fill='none' stroke='rgba(255,255,255,.18)' stroke-width='1'/>
+<rect x='25' y='132' width='50' height='16' fill='none' stroke='rgba(255,255,255,.18)' stroke-width='1'/>
+<circle cx='18' cy='22' r='7' fill='rgba(214,52,44,.9)'/><circle cx='50' cy='15' r='7' fill='rgba(214,52,44,.9)'/><circle cx='82' cy='22' r='7' fill='rgba(214,52,44,.9)'/>
+<circle cx='18' cy='57' r='7' fill='rgba(214,52,44,.62)'/><circle cx='50' cy='51' r='7' fill='rgba(214,52,44,.62)'/><circle cx='82' cy='57' r='7' fill='rgba(214,52,44,.62)'/>
+<circle cx='13' cy='100' r='7' fill='rgba(214,52,44,.35)'/><circle cx='37' cy='106' r='7' fill='rgba(214,52,44,.35)'/><circle cx='63' cy='106' r='7' fill='rgba(214,52,44,.35)'/><circle cx='87' cy='100' r='7' fill='rgba(214,52,44,.35)'/>
+<circle cx='50' cy='136' r='7' fill='rgba(90,100,120,.65)'/>
+</svg></div>
 <div class='ig-step'><h3>Organiseer je verdediging</h3><p>33 goals in 8 duels, gemiddeld meer dan 4 per wedstrijd. Een compact blok met weinig ruimte achter de linie is de basis.</p></div>
 <div class='ig-step'><h3>Geloof erin</h3><p>Laren (7e) gaf Spakenburg een punt weg thuis (2-2). Wij verloren van Laren met 1-3. Als Laren Spakenburg kan remiseren, kan Nieuwland dat ook. Wasmeer pakte ook een punt uit (1-1). Op eigen veld zijn ze niet onfeilbaar.</p></div>
 <div class='ig-step'><h3>Geen risico bij gelijke stand</h3><p>Als het 0-0 of 1-1 staat, is een punt meenemen een prima resultaat. Niet alles op alles gooien en terugkomen met lege handen.</p></div>
@@ -399,10 +419,10 @@ details.ig-card>summary{padding:14px 0}
 <p class='ig-kicker'>Vergelijking op basis van bekende duels</p>
 <h2>Hoe sterk zijn ze vergeleken met ploegen die wij kennen?</h2>
 <div class='ig-insights'>
-<div class='ig-ins'><div class='ico'>⇄</div><h3>AH'78 2 — gedeelde tegenstander</h3><p data-read lang='nl'>Spakenburg versloeg AH'78 2 thuis met 4-1. Nieuwland verloor uit 0-4 van diezelfde ploeg. AH'78 staat nu tweede, dus het is een goede maatstaaf. Spakenburg deed het beter dan wij tegen dezelfde tegenstander.</p></div>
-<div class='ig-ins'><div class='ico'>⇄</div><h3>Laren 99 — gedeelde tegenstander</h3><p data-read lang='nl'>Spakenburg gelijkspel 2-2 thuis tegen Laren. Nieuwland verloor 1-3 uit bij Laren. Laren staat 7e — een middenmoter. Spakenburg hield ze in bedwang; wij niet. Ook hier scoort Spakenburg beter.</p></div>
-<div class='ig-ins'><div class='ico'>⚽</div><h3>Beker vs Nieuwland ASC 5 — 4-3</h3><p data-read lang='nl'>In de bekerpoule won Spakenburg nipt van Nieuwland ASC 5 (4-3). Een lagere klasse dan wij, maar het was geen comfortabele overwinning.</p></div>
-<div class='ig-ins'><div class='ico'>⚽</div><h3>Beker vs Nieuwland ASC 8 — 7-1</h3><p data-read lang='nl'>In de 2e ronde van de beker won Spakenburg ruim van Nieuwland ASC 8 (7-1). ASC 8 speelt in een lagere klasse. De scoringsmarge was groot.</p></div>
+<div class='ig-ins'><div class='ico'>⇄</div><h3>AH'78 2 — gedeelde tegenstander</h3><p data-read lang='nl'>Spakenburg versloeg AH'78 2 thuis: <span class='score score-w'>4&thinsp;−&thinsp;1</span>. Nieuwland verloor uit: <span class='score score-l'>0&thinsp;−&thinsp;4</span>. AH'78 staat nu tweede — een goede maatstaaf. Spakenburg deed het beter dan wij tegen dezelfde tegenstander.</p></div>
+<div class='ig-ins'><div class='ico'>⇄</div><h3>Laren 99 — gedeelde tegenstander</h3><p data-read lang='nl'>Spakenburg gelijkspel thuis: <span class='score score-d'>2&thinsp;−&thinsp;2</span>. Nieuwland verloor uit: <span class='score score-l'>1&thinsp;−&thinsp;3</span>. Laren staat 7e — een middenmoter. Spakenburg hield ze in bedwang; wij niet.</p></div>
+<div class='ig-ins'><div class='ico'>⚽</div><h3>Beker vs Nieuwland ASC 5 — 4-3</h3><p data-read lang='nl'>In de bekerpoule won Spakenburg nipt van Nieuwland ASC 5: <span class='score score-w'>4&thinsp;−&thinsp;3</span>. Een lagere klasse dan wij, maar het was geen comfortabele overwinning.</p></div>
+<div class='ig-ins'><div class='ico'>⚽</div><h3>Beker vs Nieuwland ASC 8 — 7-1</h3><p data-read lang='nl'>In de 2e ronde van de beker won Spakenburg ruim van Nieuwland ASC 8: <span class='score score-w'>7&thinsp;−&thinsp;1</span>. ASC 8 speelt in een lagere klasse. De scoringsmarge was groot.</p></div>
 <div class='ig-ins'><div class='ico'>⌂</div><h3>Thuis puntenverlies is mogelijk</h3><p data-read lang='nl'>Twee keer remise thuis: 2-2 Laren en 1-1 Wasmeer twee weken geleden. Ze zijn niet onfeilbaar op eigen veld. Als de organisatie staat, is een punt halen een reëel scenario voor Nieuwland.</p></div>
 <div class='ig-ins'><div class='ico'>★</div><h3>Aanvalskracht, maar ook kwetsbaar</h3><p data-read lang='nl'>33 goals voor in 8 duels, maar ook 15 tegen. Ze scoren veel, maar incasseren ook. Gemiddeld bijna 2 goals per duel tegen.</p></div>
 </div>
